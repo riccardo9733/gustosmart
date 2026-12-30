@@ -1,2 +1,5 @@
 [functions."*"]
   timeout = 26
+
+[functions."keep-supabase-alive"]
+  schedule = "0 0 */3 * *"
