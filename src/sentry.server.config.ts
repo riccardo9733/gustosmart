@@ -1,11 +1,10 @@
 import * as Sentry from "@sentry/nextjs";
 
 Sentry.init({
-  dsn: "https://maPezQzmsvJvbhhvEPAkA8jJ@s2525201.eu-nbg-2.betterstackdata.com/2525209",
+  dsn: process.env.SENTRY_DSN || process.env.NEXT_PUBLIC_SENTRY_DSN,
 
-  // Adjust this value in production, or use 1.0 for testing/full tracing
-  tracesSampleRate: 1.0,
+  environment: process.env.NODE_ENV,
 
-  // Setting this option to true will print useful information to the console if you're debugging.
-  debug: false,
+  // Capture 100% of traces in dev, 10% in production
+  tracesSampleRate: process.env.NODE_ENV === "development" ? 1.0 : 0.1,
 });

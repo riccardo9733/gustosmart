@@ -185,12 +185,12 @@ export function PolicyDrawer({ isOpen, onClose, type }: PolicyDrawerProps) {
                   </h4>
                   <p className="text-xs text-muted-foreground leading-normal">
                     {locale === "it"
-                      ? "Attivando questa opzione ci aiuti a monitorare le prestazioni (Better Stack) e l'utilizzo dell'app (GA4) per correggere gli errori."
+                      ? "Attivando questa opzione ci aiuti a monitorare le prestazioni (Sentry) e l'utilizzo dell'app (GA4) per correggere gli errori."
                       : locale === "es"
-                      ? "Activar esta opción nos ayuda a supervisar el rendimiento (Better Stack) y el uso de la aplicación (GA4) para corregir errores."
+                      ? "Activar esta opción nos ayuda a supervisar el rendimiento (Sentry) y el uso de la aplicación (GA4) para corregir errores."
                       : locale === "fr"
-                      ? "Activer cette option nous aide à surveiller les performances (Better Stack) et l'utilisation de l'application (GA4) pour corriger les erreurs."
-                      : "Enabling this option helps us monitor performance (Better Stack) and app usage (GA4) to resolve errors."}
+                      ? "Activer cette option nous aide à surveiller les performances (Sentry) et l'utilisation de l'application (GA4) pour corriger les erreurs."
+                      : "Enabling this option helps us monitor performance (Sentry) and app usage (GA4) to resolve errors."}
                   </p>
                 </div>
                 <button
@@ -431,7 +431,7 @@ const policiesData: Record<
           duration: "2 anni",
         },
         {
-          name: "betterstack",
+          name: "sentry",
           type: "Diagnostica & Analytics (Terze parti)",
           purpose: "Utilizzato per il tracciamento delle prestazioni dell'applicazione e per raccogliere log diagnostici.",
           duration: "Sessione / Persistente",
@@ -519,7 +519,7 @@ const policiesData: Record<
           duration: "2 years",
         },
         {
-          name: "betterstack",
+          name: "sentry",
           type: "Diagnostics & Analytics (Third-party)",
           purpose: "Used to monitor application performance and gather diagnostic logs.",
           duration: "Session / Persistent",
@@ -607,7 +607,7 @@ const policiesData: Record<
           duration: "2 años",
         },
         {
-          name: "betterstack",
+          name: "sentry",
           type: "Diagnóstico y Análisis (Terceros)",
           purpose: "Utilizado para supervisar el rendimiento de la aplicación y recopilar registros de diagnóstico.",
           duration: "Sesión / Persistente",
@@ -695,7 +695,7 @@ const policiesData: Record<
           duration: "2 ans",
         },
         {
-          name: "betterstack",
+          name: "sentry",
           type: "Diagnostics et Analytics (Tierces)",
           purpose: "Utilisé pour surveiller les performances de l'application et collecter des journaux de diagnostic.",
           duration: "Session / Persistant",
